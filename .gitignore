@@ -1,0 +1,30 @@
+# Android Studio and local SDK configuration
+.idea/
+.gradle/
+.kotlin/
+local.properties
+*.iml
+
+# Build outputs
+build/
+app/build/
+*.apk
+*.aab
+
+# Signing material
+*.jks
+*.keystore
+keystore.properties
+
+# Native build caches
+.cxx/
+.externalNativeBuild/
+
+# Local analysis artifacts
+package/
+*.tgz
+fm.png
+
+# OS files
+.DS_Store
+Thumbs.db
